@@ -1,4 +1,4 @@
-package Queues;
+package LinearDataStructures.Queues;
 
 import java.util.ArrayDeque;
 import java.util.Queue;

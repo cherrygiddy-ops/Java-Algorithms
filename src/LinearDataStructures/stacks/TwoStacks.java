@@ -1,4 +1,4 @@
-package stacks;
+package LinearDataStructures.stacks;
 
 import java.util.Arrays;
 

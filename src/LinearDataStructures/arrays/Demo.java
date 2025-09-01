@@ -1,4 +1,4 @@
-package arrays;
+package LinearDataStructures.arrays;
 
 public class Demo {
     public static void show(){

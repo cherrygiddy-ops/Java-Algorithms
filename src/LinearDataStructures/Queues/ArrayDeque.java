@@ -1,7 +1,4 @@
-package Queues;
-
-import java.util.PriorityQueue;
-import java.util.Queue;
+package LinearDataStructures.Queues;
 
 public class ArrayDeque {
     private int[] items ;

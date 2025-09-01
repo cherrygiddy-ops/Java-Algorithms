@@ -1,8 +1,6 @@
-package Hashtables;
+package LinearDataStructures.Hashtables;
 
-import java.util.ArrayList;
 import java.util.LinkedList;
-import java.util.List;
 
 public class HashMap {
     private class Entry{

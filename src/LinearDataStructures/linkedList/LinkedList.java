@@ -1,4 +1,4 @@
-package linkedList;
+package LinearDataStructures.linkedList;
 
 import java.util.Arrays;
 

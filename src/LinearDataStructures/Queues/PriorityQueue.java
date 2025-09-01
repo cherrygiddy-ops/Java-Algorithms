@@ -1,4 +1,4 @@
-package Queues;
+package LinearDataStructures.Queues;
 
 public class PriorityQueue {
     private int[] items ;

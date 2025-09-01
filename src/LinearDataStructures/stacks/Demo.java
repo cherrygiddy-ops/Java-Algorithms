@@ -1,4 +1,4 @@
-package stacks;
+package LinearDataStructures.stacks;
 
 public class Demo {
     public static void show(){

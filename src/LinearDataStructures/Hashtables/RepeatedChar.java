@@ -1,4 +1,4 @@
-package Hashtables;
+package LinearDataStructures.Hashtables;
 
 import java.util.HashMap;
 import java.util.HashSet;

@@ -1,6 +1,4 @@
-package Hashtables;
-
-import java.util.Map;
+package LinearDataStructures.Hashtables;
 
 public class Demo {
     public static void show(){

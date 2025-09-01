@@ -1,4 +1,4 @@
-package arrays;
+package LinearDataStructures.arrays;
 
 public class Arrays {
     private int[] items = new int[4];

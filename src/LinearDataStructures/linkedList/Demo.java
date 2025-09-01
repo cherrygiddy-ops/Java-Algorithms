@@ -1,4 +1,4 @@
-package linkedList;
+package LinearDataStructures.linkedList;
 
 public class Demo {
     public static void show(){
