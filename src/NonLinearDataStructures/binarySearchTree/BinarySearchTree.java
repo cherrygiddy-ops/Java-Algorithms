@@ -1,4 +1,4 @@
-package NonLinearDataStructures.binaryTrees;
+package NonLinearDataStructures.binarySearchTree;
 
 import java.util.ArrayList;
 import java.util.List;

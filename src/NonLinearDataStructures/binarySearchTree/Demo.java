@@ -1,4 +1,4 @@
-package NonLinearDataStructures.binaryTrees;
+package NonLinearDataStructures.binarySearchTree;
 
 public class Demo {
     public static void show(){

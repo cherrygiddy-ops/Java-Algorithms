@@ -1,4 +1,4 @@
-package NonLinearDataStructures.binaryTrees;
+package NonLinearDataStructures.binarySearchTree;
 
 public class Recursion {
     //Recursion is a technique for implementing repetition
