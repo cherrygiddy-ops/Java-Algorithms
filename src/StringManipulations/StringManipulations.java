@@ -46,21 +46,9 @@ public class StringManipulations {
         return builder.toString();
     }
 
-    public static boolean areAnagram (String str1,String str2) {
-        /**
-         * Detect if two strings are anagram of each other. A string is an
-         * anagram of another string if it has the exact same characters in any
-         * order.
-         */
-        Set<Character>set = new HashSet<>();
-        for (var ch:str1.toCharArray())
-            set.add(ch);
-        for (var ch:str2.toCharArray())
-            if (!set.contains(ch)) return false;
-        return true;
-    }
+
     //O(N LOG N)
-    public static boolean areAnagram2 (String str1,String str2) {
+    public static boolean areAnagram (String str1,String str2) {
 
         if (str1==null || str2 ==null ||str1.length() != str2.length()) return false;
         //O(N)
@@ -74,7 +62,7 @@ public class StringManipulations {
 
     }
     //O(N)
-    public static boolean areAnagram3UsingHistograph (String str1,String str2) {
+    public static boolean areAnagramUsingHistograph (String str1,String str2) {
         /**
          * Detect if two strings are anagram of each other. A string is an
          * anagram of another string if it has the exact same characters in any

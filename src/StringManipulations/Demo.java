@@ -6,6 +6,6 @@ public class Demo {
     public static void show(){
         String str1 ="abca";
         String str2 ="abca";
-        System.out.println(StringManipulations.areAnagram3UsingHistograph(str1,str2));
+        System.out.println(StringManipulations.areAnagramUsingHistograph(str1,str2));
     }
 }
